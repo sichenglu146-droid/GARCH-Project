@@ -1,0 +1,5 @@
+market,ticker,has_close,close_rows,has_adj_close,adj_close_rows,paired_rows,materially_different_rows,identical_within_tolerance,maximum_absolute_difference
+SP500,^GSPC,True,4046,True,4046,4046,0,True,0.0
+STOXX50E,^STOXX50E,True,4034,True,4034,4034,0,True,0.0
+N225,^N225,True,3934,True,3934,3934,0,True,0.0
+FTSE,^FTSE,True,4060,True,4060,4060,0,True,0.0
